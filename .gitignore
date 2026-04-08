@@ -1,0 +1,23 @@
+# Конфиги
+config*
+.env*
+config.json
+config.yaml
+
+# База данных
+*.db
+users.db
+*.sqlite*
+
+# Логи и временные файлы
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Go
+*.exe
